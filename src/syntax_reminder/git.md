@@ -240,13 +240,12 @@ git push origin master
 ### Rebase
 
 ``` bash
-git rebase master # Incorporate changes from master into the current branch
+git rebase main # Rebase current branch onto main 
 git push -f
 
+git pull --rebase origin main # Fetch changes from main, then rebase current branch onto main
 git rebase -i main # Interactive rebase
-
 git commit --fixup <commit> # Create fixup commit
-
 git rebase -i --autosquash main # Squash fixup! and squash! commits
 ```
 
