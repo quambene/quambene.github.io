@@ -377,13 +377,12 @@ git commit # no commit message required; commit message "Merge branch 'branch_na
 git push origin master
 </code></pre>
 <h3 id="rebase"><a class="header" href="#rebase">Rebase</a></h3>
-<pre><code class="language-bash">git rebase master # Incorporate changes from master into the current branch
+<pre><code class="language-bash">git rebase main # Rebase current branch onto main 
 git push -f
 
+git pull --rebase origin main # Fetch changes from main, then rebase current branch onto main
 git rebase -i main # Interactive rebase
-
 git commit --fixup &lt;commit&gt; # Create fixup commit
-
 git rebase -i --autosquash main # Squash fixup! and squash! commits
 </code></pre>
 <h4 id="interactive-rebase"><a class="header" href="#interactive-rebase">Interactive rebase</a></h4>
