@@ -169,14 +169,38 @@
 
                 <div id="content" class="content">
                     <main>
-                        <h1 id="projects"><a class="header" href="#projects">Projects</a></h1>
+                        <!-- markdownlint-disable MD059 -->
+<h1 id="projects"><a class="header" href="#projects">Projects</a></h1>
 <p>Some of my projects are summarized as follows. <a href="/about.html">More</a> about me.</p>
 <h2 id="vacuna"><a class="header" href="#vacuna">Vacuna</a></h2>
 <ul>
-<li>functional description: smart vaccination app</li>
-<li>technical description: mobile development with focus on UX/UI design</li>
+<li>functional description: Mobile app for iOS and Android that digitizes paper
+vaccination certificates and keeps track of upcoming vaccinations</li>
+<li>technical description: Flutter app with a Rust backend that recognizes
+vaccination entries in photos of vaccination certificates using machine
+learning</li>
 <li>tech stack: Flutter+Rust</li>
 <li>website: <a href="https://vacuna.io">https://vacuna.io</a></li>
+</ul>
+<h2 id="taxel"><a class="header" href="#taxel">Taxel</a></h2>
+<ul>
+<li>functional description: Open-source desktop app for German businesses to
+prepare, validate, and submit their eBilanz (electronic balance sheet) to the
+tax office</li>
+<li>technical description: Rust library, CLI, and desktop app that builds eBilanz
+reports as XBRL instance documents based on the official HGB taxonomy and
+submits them via ERiC (ELSTER Rich Client)</li>
+<li>tech stack: Rust, egui/eframe, XBRL, ERiC</li>
+<li>website: <a href="https://github.com/quambene/taxel">https://github.com/quambene/taxel</a></li>
+</ul>
+<h2 id="eric"><a class="header" href="#eric">Eric</a></h2>
+<ul>
+<li>functional description: Open-source Rust library for validating and submitting
+tax data, such as tax returns and the eBilanz, to the German tax authorities
+via ELSTER</li>
+<li>technical description: Bindings and SDK for the ELSTER Rich Client (ERiC)</li>
+<li>tech stack: Rust, C FFI, bindgen</li>
+<li>website: <a href="https://github.com/quambene/eric-rs">https://github.com/quambene/eric-rs</a></li>
 </ul>
 <h2 id="bogrep"><a class="header" href="#bogrep">Bogrep</a></h2>
 <ul>
@@ -191,20 +215,6 @@
 <li>technical description: command line tool</li>
 <li>tech stack: Rust</li>
 <li>website: <a href="https://github.com/quambene/pigeon-rs">https://github.com/quambene/pigeon-rs</a></li>
-</ul>
-<h2 id="eric"><a class="header" href="#eric">Eric</a></h2>
-<ul>
-<li>functional description: Rust bindings for the German tax library</li>
-<li>technical description: Bindings and SDK for the ELSTER Rich Client (ERiC)</li>
-<li>tech stack: Rust</li>
-<li>website: <a href="https://github.com/quambene/eric-rs">https://github.com/quambene/eric-rs</a></li>
-</ul>
-<h2 id="taxel"><a class="header" href="#taxel">Taxel</a></h2>
-<ul>
-<li>functional description: open-source tax application written in Rust</li>
-<li>technical description: CLI for the electronic balance sheet (eBilanz)</li>
-<li>tech stack: Rust, Python</li>
-<li>website: <a href="https://github.com/quambene/taxel">https://github.com/quambene/taxel</a></li>
 </ul>
 <h2 id="turtle"><a class="header" href="#turtle">Turtle</a></h2>
 <ul>
